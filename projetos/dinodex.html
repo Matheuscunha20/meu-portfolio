@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinodex — Estudo de caso | GenesisTec</title>
+  <meta name="description" content="Enciclopédia de dinossauros estilo Pokédex com 1.258 espécies, em .NET MAUI Blazor Hybrid.">
+  <meta name="theme-color" content="#050810">
+  <meta property="og:title" content="Dinodex — Estudo de caso | GenesisTec">
+  <meta property="og:description" content="Enciclopédia de dinossauros estilo Pokédex com 1.258 espécies, em .NET MAUI Blazor Hybrid.">
+  <meta property="og:image" content="https://www.genesistec.dev.br/assets/LOGOO.png">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.genesistec.dev.br/projetos/dinodex.html">
+  <link rel="icon" href="../assets/LOGOO.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:ital,wght@0,100;0,300;0,400;0,600;0,900;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/LOGOO.png" alt="GenesisTec Logo">
+      <span>GENESISTEC</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#home">Início</a></li>
+      <li><a href="../index.html#projetos">Projetos</a></li>
+      <li><a href="../index.html#servicos">Serviços</a></li>
+      <li><a href="../index.html#sobre">Sobre</a></li>
+      <li><a href="../index.html#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <p class="breadcrumb"><a href="../index.html#projetos">Projetos</a> <span>/ Dinodex</span></p>
+      <div class="section-tag">Web & Mobile · No ar</div>
+      <h1 class="section-title">Dinodex</h1>
+      <p class="case-lead">Enciclopédia de dinossauros no estilo Pokédex com 1.258 espécies. O mesmo código em .NET roda como site e como aplicativo para Windows e Android, com contas de usuário e favoritos.</p>
+      <div class="case-actions">
+        <a href="https://dinodex-matheus-b6faeadubchhc9en.chilecentral-01.azurewebsites.net/" class="btn-primary" target="_blank" rel="noopener"><span>Abrir o Dinodex</span></a>
+        <span class="project-link is-private">🔒 Código privado</span>
+      </div>
+      <dl class="case-meta">
+        <div><dt>Papel</dt><dd>Projeto pessoal: do zero ao deploy</dd></div>
+        <div><dt>Stack</dt><dd>C#, .NET 10, MAUI Blazor Hybrid</dd></div>
+        <div><dt>Hospedagem</dt><dd>Azure App Service</dd></div>
+      </dl>
+      <div class="case-gallery">
+        <figure>
+          <img src="../assets/projetos/dinodex-inicio.webp" alt="Página inicial do Dinodex" loading="lazy">
+          <figcaption>Página inicial com a espécie do dia.</figcaption>
+        </figure>
+        <div class="duo">
+          <figure>
+            <img src="../assets/projetos/dinodex-catalogo.webp" alt="Catálogo do Dinodex" loading="lazy">
+            <figcaption>Catálogo completo com busca e filtros de era, dieta e grupo.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/projetos/dinodex-celular.webp" alt="Dinodex no celular" loading="lazy">
+            <figcaption>Versão de celular, com navegação por abas.</figcaption>
+          </figure>
+        </div>
+        <figure>
+          <img src="../assets/projetos/dinodex-ficha.webp" alt="Ficha de uma espécie" loading="lazy">
+          <figcaption>Ficha de cada espécie, com navegação para a anterior e a próxima do mesmo período.</figcaption>
+        </figure>
+      </div>
+      <section class="case-section">
+        <h2>A ideia</h2>
+        <p>Uma forma divertida de explorar os dinossauros: o visual de uma Pokédex, com informação organizada por era, dieta e grupo, e a possibilidade de montar a própria coleção de favoritos.</p>
+      </section>
+      <section class="case-section">
+        <h2>O que tem</h2>
+        <ul>
+          <li>1.258 espécies carregadas de uma base própria</li>
+          <li>Navegação por era (Triássico, Jurássico e Cretáceo), com abas de dieta</li>
+          <li>Catálogo com busca que ignora acentos e filtros combinados, que são lembrados ao voltar da ficha</li>
+          <li>Contas de usuário com senha protegida (PBKDF2) e favoritos salvos na conta</li>
+          <li>Visual escuro no estilo Pokédex, com silhuetas por grupo quando a espécie não tem imagem</li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>Como foi construído</h2>
+        <ul>
+          <li>Um só código em .NET MAUI Blazor Hybrid, com componentes compartilhados entre o site (Blazor Web) e o app (Windows e Android)</li>
+          <li>Site publicado no Azure App Service</li>
+          <li>Imagens das espécies usadas com autorização dos autores, com crédito em cada ficha</li>
+        </ul>
+      </section>
+      <div class="case-actions">
+        <a href="../index.html#contato" class="btn-primary"><span>Quero um sistema assim</span></a>
+        <a href="../index.html#projetos" class="btn-secondary">Ver outros projetos</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="../assets/LOGOO.png" alt="GenesisTec">
+      <span>GENESISTEC</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/matheus-cunha-dev" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../privacidade.html">Privacidade</a>
+    </div>
+    <p class="footer-copy">© <span id="year">2026</span> GenesisTec · Matheus Cunha</p>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

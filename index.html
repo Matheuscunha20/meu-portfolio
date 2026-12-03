@@ -36,6 +36,7 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Início</a></li>
       <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#servicos">Serviços</a></li>
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
@@ -75,15 +76,18 @@
         <div class="project-card featured reveal">
           <div class="project-corner"></div>
           <span class="project-tag">Destaque · SaaS</span>
-          <div class="project-icon">🐄</div>
+          <a class="project-shot" href="projetos/agroarca.html"><img src="assets/projetos/agroarca-painel.webp" alt="Painel do AgroArca com alertas de vacinas, estoque e galpões" loading="lazy" width="1200" height="750"></a>
           <h3 class="project-title">AgroArca</h3>
-          <p class="project-desc">Sistema de gestão para criadores de animais, para qualquer tipo de criação, não só aves. Controle do rebanho, manejo e produção num só lugar. "Cuide do seu rebanho como um bom pastor."</p>
+          <p class="project-desc">Sistema web de gestão para fazendas de qualquer criação: rebanho, vacinação, saúde, estoque de alimento, financeiro e equipe, com painel de alertas, modo campo que funciona sem internet e demonstração sem cadastro.</p>
           <div class="project-tech">
             <span class="tech-badge">C#</span>
             <span class="tech-badge">ASP.NET Core 8</span>
+            <span class="tech-badge">Entity Framework</span>
             <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">Docker</span>
           </div>
           <div class="project-links">
+            <a class="project-link" href="projetos/agroarca.html"><span>Ver detalhes</span> →</a>
             <a class="project-link" href="https://github.com/Matheuscunha20/SistemaDeGerenciamentoDeGranja" target="_blank" rel="noopener"><span>Ver código</span> →</a>
           </div>
           <p class="project-author">Desenvolvido por <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">Matheus Cunha</a></p>
@@ -117,9 +121,11 @@
             <span class="tech-badge">C#</span>
             <span class="tech-badge">.NET 10</span>
             <span class="tech-badge">Blazor</span>
+            <span class="tech-badge">PostgreSQL</span>
             <span class="tech-badge">Unity</span>
           </div>
           <div class="project-links">
+            <a class="project-link" href="projetos/forja-de-herois.html"><span>Ver detalhes</span> →</a>
             <span class="project-link is-private">🔒 Código privado</span>
           </div>
           <p class="project-author">Desenvolvido por <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">Matheus Cunha</a></p>
@@ -128,7 +134,7 @@
         <div class="project-card reveal reveal-delay-1">
           <div class="project-corner"></div>
           <span class="project-tag">Web & Mobile · No ar</span>
-          <div class="project-icon">🦖</div>
+          <a class="project-shot" href="projetos/dinodex.html"><img src="assets/projetos/dinodex-inicio.webp" alt="Página inicial do Dinodex com a espécie do dia" loading="lazy" width="1200" height="750"></a>
           <h3 class="project-title">Dinodex</h3>
           <p class="project-desc">Enciclopédia de dinossauros no estilo Pokédex com 1.258 espécies: navegação por era, busca, filtros, ficha de cada espécie e contas com favoritos. O mesmo código roda como site e como app (Windows e Android).</p>
           <div class="project-tech">
@@ -138,6 +144,7 @@
             <span class="tech-badge">Azure</span>
           </div>
           <div class="project-links">
+            <a class="project-link" href="projetos/dinodex.html"><span>Ver detalhes</span> →</a>
             <a class="project-link is-live" href="https://dinodex-matheus-b6faeadubchhc9en.chilecentral-01.azurewebsites.net/" target="_blank" rel="noopener"><span>Ver ao vivo</span> ↗</a>
             <span class="project-link is-private">🔒 Código privado</span>
           </div>
@@ -161,6 +168,67 @@
           <p class="project-author">Projeto em grupo (UNIVESP), com participação de <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">Matheus Cunha</a></p>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">O que eu faço</div>
+        <h2 class="section-title">Serviços para o seu <em>Negócio</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🌐</div>
+          <h3 class="service-title">Sites e landing pages</h3>
+          <p class="service-desc">Site profissional, rápido e pronto para celular, com domínio próprio, e-mail com o nome da empresa e botão de WhatsApp. Ideal para quem quer ser encontrado e passar confiança.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">🧩</div>
+          <h3 class="service-title">Sistemas web sob medida</h3>
+          <p class="service-desc">Controle de clientes, estoque, agenda, vendas ou financeiro do jeito que a sua empresa trabalha, com login, perfis de acesso e relatórios. Chega de planilha espalhada.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">📱</div>
+          <h3 class="service-title">Aplicativos para celular e PC</h3>
+          <p class="service-desc">Apps que instalam no celular e no computador, inclusive com uso sem internet, para a equipe registrar tudo onde o trabalho acontece.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">⚙️</div>
+          <h3 class="service-title">Automação e dados</h3>
+          <p class="service-desc">Tarefas repetitivas automatizadas, integração entre sistemas e painéis com os números que importam. Experiência com ERP, banco de dados e mapeamento de processos.</p>
+        </div>
+      </div>
+
+      <div class="process reveal">
+        <h3 class="process-title">Como eu <em>trabalho</em></h3>
+        <ol class="process-steps">
+          <li class="process-step">
+            <span class="process-num">01</span>
+            <h4>Conversa</h4>
+            <p>Entendo o seu negócio e o problema que precisa ser resolvido. Sem compromisso.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">02</span>
+            <h4>Proposta</h4>
+            <p>Você recebe o escopo, o prazo e o valor por escrito, antes de qualquer pagamento.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">03</span>
+            <h4>Desenvolvimento</h4>
+            <p>Entregas por etapas: você acompanha, testa e opina enquanto o projeto é construído.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">04</span>
+            <h4>Entrega e suporte</h4>
+            <p>Publicação, orientação de uso e um período de ajustes combinado na proposta.</p>
+          </li>
+        </ol>
+        <div class="process-cta">
+          <a href="#contato" class="btn-primary"><span>Pedir um orçamento</span></a>
+        </div>
       </div>
     </div>
   </section>
@@ -274,7 +342,7 @@
             <textarea id="f-mensagem" name="mensagem" placeholder="Conte mais detalhes..." required></textarea>
           </div>
           <div class="form-submit">
-            <p class="form-note">Ao enviar, a conversa abre no WhatsApp com sua mensagem pronta.</p>
+            <p class="form-note">Ao enviar, a conversa abre no WhatsApp com sua mensagem pronta. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
             <button type="submit" class="btn-primary"><span>Enviar Mensagem</span></button>
           </div>
         </form>
@@ -288,9 +356,15 @@
       <img src="assets/LOGOO.png" alt="GenesisTec">
       <span>GENESISTEC</span>
     </div>
-    <p class="footer-copy">© <span id="year">2026</span> GenesisTec. Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/matheus-cunha-dev" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="privacidade.html">Privacidade</a>
+    </div>
+    <p class="footer-copy">© <span id="year">2026</span> GenesisTec · Matheus Cunha</p>
   </footer>
 
   <script src="script.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
