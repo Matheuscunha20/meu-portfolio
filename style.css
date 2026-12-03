@@ -533,8 +533,31 @@ section {
 .project-card { display: flex; flex-direction: column; align-items: flex-start; }
 .project-tech { margin-bottom: 28px; }
 
-.project-link {
+.project-links {
   margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.project-author {
+  margin-top: 16px;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: var(--text-dim);
+  position: relative;
+  z-index: 1;
+}
+.project-author a {
+  color: var(--cyan);
+  text-decoration: none;
+}
+.project-author a:hover { text-decoration: underline; }
+
+.project-link {
   position: relative;
   z-index: 1;
   font-family: 'Rajdhani', sans-serif;
@@ -550,6 +573,13 @@ section {
   color: #fff;
   text-shadow: 0 0 16px rgba(0, 229, 255, 0.7);
 }
+.project-link.is-live {
+  padding: 6px 14px;
+  border: 1px solid var(--cyan);
+  background: rgba(0, 229, 255, 0.08);
+}
+.project-link.is-live:hover { background: rgba(0, 229, 255, 0.18); }
+
 .project-link.is-private {
   color: var(--text-dim);
   letter-spacing: 2px;
