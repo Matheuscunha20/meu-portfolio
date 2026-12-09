@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto IA · Tio Rex — Estudo de caso | GenesisTec</title>
+  <meta name="description" content="Inteligência artificial própria em C#, especialista em paleontologia, com redes neurais, raciocínio lógico e português feitos do zero.">
+  <meta name="theme-color" content="#050810">
+  <meta property="og:title" content="Projeto IA · Tio Rex — Estudo de caso | GenesisTec">
+  <meta property="og:description" content="Inteligência artificial própria em C#, especialista em paleontologia, com redes neurais, raciocínio lógico e português feitos do zero.">
+  <meta property="og:image" content="https://www.genesistec.dev.br/assets/LOGOO.png">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.genesistec.dev.br/projetos/projeto-ia.html">
+  <link rel="icon" href="../assets/LOGOO.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:ital,wght@0,100;0,300;0,400;0,600;0,900;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/LOGOO.png" alt="GenesisTec Logo">
+      <span>GENESISTEC</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#home">Início</a></li>
+      <li><a href="../index.html#projetos">Projetos</a></li>
+      <li><a href="../index.html#servicos">Serviços</a></li>
+      <li><a href="../index.html#sobre">Sobre</a></li>
+      <li><a href="../index.html#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <p class="breadcrumb"><a href="../index.html#projetos">Projetos</a> <span>/ Projeto IA</span></p>
+      <div class="section-tag">Inteligência Artificial · Em desenvolvimento</div>
+      <h1 class="section-title">Projeto IA · <em>Tio Rex</em></h1>
+      <p class="case-lead">Uma inteligência artificial própria, especialista em paleontologia, construída do zero em C# e .NET. Em vez de usar um modelo pronto, cada peça foi escrita à mão: o motor matemático, as redes neurais, o raciocínio lógico e a compreensão de português. As respostas chegam pela voz do Tio Rex, o mascote, sempre com fontes e deixando claro o que é certeza e o que é estimativa.</p>
+      <div class="case-actions">
+        <span class="project-link is-private">🔒 Código privado · nome provisório</span>
+      </div>
+      <dl class="case-meta">
+        <div><dt>Papel</dt><dd>Projeto pessoal: concepção, arquitetura e código</dd></div>
+        <div><dt>Stack</dt><dd>C#, .NET 10, sem bibliotecas de machine learning</dd></div>
+        <div><dt>Andamento</dt><dd>46 de 69 entregas · 1.563 testes automatizados</dd></div>
+      </dl>
+      <div class="case-gallery">
+        <figure>
+          <img src="../assets/projetos/ia-chat.webp" alt="Tio Rex respondendo sobre o Tyrannosaurus" loading="lazy">
+          <figcaption>O Tio Rex explica o Tyrannosaurus: espécies, família, quando viveu, onde acharam fósseis, tamanho e peso, com notas de fonte em cada informação.</figcaption>
+        </figure>
+        <div class="duo">
+          <figure>
+            <img src="../assets/projetos/ia-comparacao.webp" alt="Comparação entre T. rex e Spinosaurus e busca por características" loading="lazy">
+            <figcaption>Comparação entre espécies e busca por características ("carnívoros do Jurássico com mais de 8 m"), separando o que é certo do que só é possível.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/projetos/ia-celular.webp" alt="Chat do Tio Rex no celular" loading="lazy">
+            <figcaption>A tela de chat também funciona no celular.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <section class="case-section">
+        <h2>A ideia</h2>
+        <p>Criar um assistente de paleontologia confiável, que nunca inventa: se a base não tem o dado, ele diz que não tem. A primeira aplicação será o Dinodex, onde o Tio Rex vai responder perguntas de curiosos e crianças, mesmo quando elas chegam curtas, vagas ou com erros de digitação.</p>
+      </section>
+      <section class="case-section">
+        <h2>O que já funciona</h2>
+        <ul>
+          <li><strong>Motor matemático e redes neurais próprias</strong>: camadas densas, retropropagação verificada, otimizadores SGD, Momentum e Adam, treino com validação e parada antecipada</li>
+          <li><strong>Raciocínio simbólico</strong>: regras, lógica de três valores (sim, não e "não dá para afirmar") e raciocínio sobre tempo e quantidades</li>
+          <li><strong>Português</strong>: tokenizador, vocabulário e classificador de intenções com 94,3% de acerto num teste independente</li>
+          <li><strong>Busca própria</strong> (BM25) tolerante a erros de digitação e a nomes populares, científicos ou abreviados</li>
+          <li><strong>Base de conhecimento</strong> com as 1.257 espécies do Dinodex, enriquecida com a Paleobiology Database, sempre com a fonte de cada dado</li>
+          <li><strong>Tio Rex</strong>: respostas em frases simples, com memória da conversa e proteção de dados pessoais</li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>Como está sendo construído</h2>
+        <ul>
+          <li>Núcleo sem nenhuma dependência externa, garantido por um teste automatizado</li>
+          <li>Abordagem neurossimbólica: redes neurais para entender a pergunta e regras com lógica para responder com segurança</li>
+          <li>Planejamento com 69 entregas, requisitos, arquitetura e registro de decisões documentados no repositório</li>
+          <li>Roda localmente em CPU; a publicação online vem depois das etapas de segurança e limites de uso</li>
+        </ul>
+      </section>
+      <p class="case-note">Projeto em desenvolvimento e ainda sem versão online. As telas acima são do protótipo local da tela de chat.</p>
+      <div class="case-actions">
+        <a href="../index.html#contato" class="btn-primary"><span>Falar sobre o projeto</span></a>
+        <a href="../index.html#projetos" class="btn-secondary">Ver outros projetos</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="../assets/LOGOO.png" alt="GenesisTec">
+      <span>GENESISTEC</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/matheus-cunha-275492160" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../privacidade.html">Privacidade</a>
+    </div>
+    <p class="footer-copy">© <span id="year">2026</span> GenesisTec · Matheus Cunha</p>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
