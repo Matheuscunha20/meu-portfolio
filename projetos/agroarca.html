@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroArca — Estudo de caso | GenesisTec</title>
+  <meta name="description" content="Sistema web de gestão rural para qualquer criação: rebanho, sanidade, estoque, financeiro e equipe.">
+  <meta name="theme-color" content="#050810">
+  <meta property="og:title" content="AgroArca — Estudo de caso | GenesisTec">
+  <meta property="og:description" content="Sistema web de gestão rural para qualquer criação: rebanho, sanidade, estoque, financeiro e equipe.">
+  <meta property="og:image" content="https://www.genesistec.dev.br/assets/LOGOO.png">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.genesistec.dev.br/projetos/agroarca.html">
+  <link rel="icon" href="../assets/LOGOO.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:ital,wght@0,100;0,300;0,400;0,600;0,900;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/LOGOO.png" alt="GenesisTec Logo">
+      <span>GENESISTEC</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#home">Início</a></li>
+      <li><a href="../index.html#projetos">Projetos</a></li>
+      <li><a href="../index.html#servicos">Serviços</a></li>
+      <li><a href="../index.html#sobre">Sobre</a></li>
+      <li><a href="../index.html#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <p class="breadcrumb"><a href="../index.html#projetos">Projetos</a> <span>/ AgroArca</span></p>
+      <div class="section-tag">SaaS · Gestão rural</div>
+      <h1 class="section-title">AgroArca</h1>
+      <p class="case-lead">Sistema web de gestão para propriedades rurais de qualquer criação: bovinos, suínos, aves, ovinos, caprinos, equinos e bubalinos. Reúne rebanho, sanidade, estoque de alimento, financeiro e equipe num só lugar, com um painel que mostra o que precisa de atenção. <em>"Cuide do seu rebanho como um bom pastor."</em></p>
+      <div class="case-actions">
+        <a href="https://github.com/Matheuscunha20/SistemaDeGerenciamentoDeGranja" class="btn-secondary" target="_blank" rel="noopener">Ver código no GitHub</a>
+      </div>
+      <dl class="case-meta">
+        <div><dt>Papel</dt><dd>Projeto pessoal: do zero ao deploy</dd></div>
+        <div><dt>Stack</dt><dd>C#, ASP.NET Core 8 MVC, EF Core, MySQL</dd></div>
+        <div><dt>Qualidade</dt><dd>135 testes automatizados + CI no GitHub Actions</dd></div>
+      </dl>
+      <div class="case-gallery">
+        <figure>
+          <img src="../assets/projetos/agroarca-painel.webp" alt="Painel do AgroArca" loading="lazy">
+          <figcaption>Painel: alertas de vacinas atrasadas, estoque baixo, animais em atenção, ocupação dos galpões e contas a pagar.</figcaption>
+        </figure>
+        <div class="duo">
+          <figure>
+            <img src="../assets/projetos/agroarca-animais.webp" alt="Lista de animais do rebanho" loading="lazy">
+            <figcaption>Rebanho com busca e filtros por espécie, galpão e saúde.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/projetos/agroarca-celular.webp" alt="Modo campo no celular" loading="lazy">
+            <figcaption>Modo campo: pesagens e vacinas registradas no curral, mesmo sem internet.</figcaption>
+          </figure>
+        </div>
+        <figure>
+          <img src="../assets/projetos/agroarca-financeiro.webp" alt="Financeiro do AgroArca" loading="lazy">
+          <figcaption>Financeiro: lançamentos, contas a pagar e a receber, fluxo de caixa e resultado por lote.</figcaption>
+        </figure>
+      </div>
+      <section class="case-section">
+        <h2>O problema</h2>
+        <p>Muitos produtores controlam o rebanho em caderno ou planilhas soltas: vacinas esquecidas, ração que acaba sem aviso, galpão lotado e nenhuma visão de quanto cada lote dá de lucro.</p>
+      </section>
+      <section class="case-section">
+        <h2>A solução</h2>
+        <ul>
+          <li><strong>Painel de alertas</strong>: vacinas atrasadas, estoque baixo, galpões lotados e animais em tratamento</li>
+          <li><strong>Rebanho</strong>: animais, lotes e galpões com controle de capacidade; 7 espécies e cerca de 55 raças já cadastradas</li>
+          <li><strong>Sanidade</strong>: agenda de vacinas com cálculo da próxima dose, vacinação em grupo e ocorrências de saúde</li>
+          <li><strong>Estoque</strong>: entradas e saídas, consumo médio diário e previsão de quantos dias o alimento dura</li>
+          <li><strong>Financeiro</strong>: receitas, despesas, contas a pagar e a receber, fluxo de caixa e lucro por lote</li>
+          <li><strong>Equipe</strong>: perfis de Dono, Gerente e Funcionário, com convite por link</li>
+          <li><strong>Modo campo</strong>: registro de pesagens e vacinas no celular, mesmo sem internet</li>
+          <li><strong>Demonstração sem cadastro</strong>: cada visitante ganha uma fazenda de exemplo, apagada em 24 horas</li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>Como foi construído</h2>
+        <ul>
+          <li>Arquitetura em camadas: Domain, Data, Services e Web, com o fluxo Controller → Service → Banco</li>
+          <li>Multi-fazenda desde a base: cada cliente vê apenas os próprios dados</li>
+          <li>135 testes automatizados (xUnit) e GitHub Actions que compila, testa e sobe o sistema com banco real a cada mudança</li>
+          <li>Deploy com Docker; segurança com cookies só em HTTPS, cabeçalhos de proteção e limite de tentativas no login</li>
+        </ul>
+      </section>
+      <div class="case-actions">
+        <a href="../index.html#contato" class="btn-primary"><span>Quero um sistema assim</span></a>
+        <a href="../index.html#projetos" class="btn-secondary">Ver outros projetos</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="../assets/LOGOO.png" alt="GenesisTec">
+      <span>GENESISTEC</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/matheus-cunha-275492160" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../privacidade.html">Privacidade</a>
+    </div>
+    <p class="footer-copy">© <span id="year">2026</span> GenesisTec · Matheus Cunha</p>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

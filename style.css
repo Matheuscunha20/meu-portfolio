@@ -533,8 +533,31 @@ section {
 .project-card { display: flex; flex-direction: column; align-items: flex-start; }
 .project-tech { margin-bottom: 28px; }
 
-.project-link {
+.project-links {
   margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.project-author {
+  margin-top: 16px;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: var(--text-dim);
+  position: relative;
+  z-index: 1;
+}
+.project-author a {
+  color: var(--cyan);
+  text-decoration: none;
+}
+.project-author a:hover { text-decoration: underline; }
+
+.project-link {
   position: relative;
   z-index: 1;
   font-family: 'Rajdhani', sans-serif;
@@ -550,6 +573,13 @@ section {
   color: #fff;
   text-shadow: 0 0 16px rgba(0, 229, 255, 0.7);
 }
+.project-link.is-live {
+  padding: 6px 14px;
+  border: 1px solid var(--cyan);
+  background: rgba(0, 229, 255, 0.08);
+}
+.project-link.is-live:hover { background: rgba(0, 229, 255, 0.18); }
+
 .project-link.is-private {
   color: var(--text-dim);
   letter-spacing: 2px;
@@ -841,6 +871,190 @@ footer {
   letter-spacing: 1px;
 }
 
+
+/* ── Prints nos cards ── */
+.project-shot {
+  display: block;
+  width: 100%;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 16 / 9;
+  background: var(--dark2);
+}
+.project-card.featured .project-shot { aspect-ratio: 21 / 8; }
+.project-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.project-card:hover .project-shot img { transform: scale(1.03); }
+
+/* ── Serviços ── */
+#servicos {
+  padding: 120px 0;
+  background: linear-gradient(180deg, var(--dark) 0%, var(--dark2) 100%);
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.service-card {
+  background: var(--glass);
+  border: 1px solid var(--border);
+  padding: 32px 26px;
+  transition: border-color 0.3s, transform 0.3s;
+}
+.service-card:hover { border-color: rgba(0, 229, 255, 0.4); transform: translateY(-4px); }
+.service-icon {
+  width: 52px; height: 52px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, var(--glass), var(--glass2));
+  margin-bottom: 20px;
+}
+.service-title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.service-desc { font-size: 0.88rem; color: var(--text-dim); line-height: 1.75; }
+
+.process { margin-top: 90px; }
+.process-title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #fff;
+  margin-bottom: 40px;
+}
+.process-title em {
+  font-style: normal;
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.process-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  counter-reset: none;
+}
+.process-step {
+  position: relative;
+  padding: 28px 24px 24px;
+  border-top: 2px solid var(--cyan);
+  background: rgba(0, 229, 255, 0.03);
+}
+.process-num {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.process-step h4 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 12px 0 8px;
+}
+.process-step p { font-size: 0.88rem; color: var(--text-dim); line-height: 1.7; }
+.process-cta { margin-top: 40px; display: flex; justify-content: center; }
+
+/* ── Links ── */
+.form-note a, .legal a { color: var(--cyan); }
+.footer-links { display: flex; gap: 24px; }
+.footer-links a {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.footer-links a:hover { color: var(--cyan); }
+
+/* ── Páginas internas (estudos de caso, privacidade, 404) ── */
+.page { position: relative; z-index: 1; padding: 150px 0 100px; min-height: 100vh; }
+.page .container { max-width: 960px; }
+.breadcrumb {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.breadcrumb a { color: var(--cyan); text-decoration: none; }
+.breadcrumb span { color: var(--text-dim); }
+.case-lead { font-size: 1.1rem; color: var(--text); line-height: 1.9; margin: 24px 0 32px; max-width: 760px; }
+.case-actions { display: flex; flex-wrap: wrap; gap: 16px; margin: 8px 0 56px; }
+.case-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 56px;
+}
+.case-meta div { padding: 18px 20px; border: 1px solid var(--border); background: var(--glass); }
+.case-meta dt {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.7rem; letter-spacing: 3px; text-transform: uppercase; color: var(--cyan);
+  margin-bottom: 6px;
+}
+.case-meta dd { font-size: 0.95rem; color: #fff; }
+.case-section { margin-bottom: 56px; display: block; min-height: 0; }
+.case-section h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.7rem;
+  letter-spacing: 3px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+.case-section p, .case-section li { color: var(--text-dim); line-height: 1.85; font-size: 0.98rem; }
+.case-section ul { padding-left: 20px; display: grid; gap: 6px; }
+.case-section li::marker { color: var(--cyan); }
+.case-gallery { display: grid; gap: 24px; margin-bottom: 56px; }
+.case-gallery figure { margin: 0; }
+.case-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+.case-gallery figcaption { font-size: 0.8rem; color: var(--text-dim); margin-top: 10px; letter-spacing: 0.5px; }
+.case-gallery .duo { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: start; }
+.case-note {
+  padding: 18px 22px;
+  border-left: 2px solid var(--purple);
+  background: var(--glass2);
+  color: var(--text-dim);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 56px;
+}
+.legal h2 {
+  font-family: 'Rajdhani', sans-serif; font-size: 1.35rem; letter-spacing: 2px; color: #fff;
+  margin: 36px 0 10px;
+}
+.legal p, .legal li { color: var(--text-dim); line-height: 1.85; }
+.legal ul { padding-left: 20px; }
+
 /* ── Animações de reveal ── */
 .reveal {
   opacity: 0;
@@ -897,6 +1111,12 @@ button:focus-visible {
   .contact-grid { grid-template-columns: 1fr; gap: 40px; }
 
   .projects-grid { grid-template-columns: 1fr; }
+  .services-grid, .process-steps { grid-template-columns: 1fr 1fr; }
+  .case-meta { grid-template-columns: 1fr 1fr; }
+  .case-gallery .duo { grid-template-columns: 1fr; }
+  .case-gallery .duo figure:last-child { max-width: 300px; margin: 0 auto; }
+  .project-card.featured .project-shot { aspect-ratio: 16 / 9; }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
   .project-card.featured { grid-column: span 1; }
 
   footer {
@@ -913,6 +1133,8 @@ button:focus-visible {
   .hero-subtitle { letter-spacing: 1px; font-size: 1rem; }
   .project-card { padding: 28px 22px; }
   .form-submit { justify-content: center; text-align: center; }
+  .services-grid, .process-steps, .case-meta { grid-template-columns: 1fr; }
+  .page { padding-top: 120px; }
   .about-stats { grid-template-columns: repeat(3, 1fr); }
   .stat-num { font-size: 1.8rem; }
 }

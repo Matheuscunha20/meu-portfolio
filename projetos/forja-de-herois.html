@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forja de Heróis — Estudo de caso | GenesisTec</title>
+  <meta name="description" content="Estúdio de criação de cartas colecionáveis para um jogo de heróis na Unity, feito em C# e .NET.">
+  <meta name="theme-color" content="#050810">
+  <meta property="og:title" content="Forja de Heróis — Estudo de caso | GenesisTec">
+  <meta property="og:description" content="Estúdio de criação de cartas colecionáveis para um jogo de heróis na Unity, feito em C# e .NET.">
+  <meta property="og:image" content="https://www.genesistec.dev.br/assets/LOGOO.png">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.genesistec.dev.br/projetos/forja-de-herois.html">
+  <link rel="icon" href="../assets/LOGOO.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:ital,wght@0,100;0,300;0,400;0,600;0,900;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/LOGOO.png" alt="GenesisTec Logo">
+      <span>GENESISTEC</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#home">Início</a></li>
+      <li><a href="../index.html#projetos">Projetos</a></li>
+      <li><a href="../index.html#servicos">Serviços</a></li>
+      <li><a href="../index.html#sobre">Sobre</a></li>
+      <li><a href="../index.html#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <p class="breadcrumb"><a href="../index.html#projetos">Projetos</a> <span>/ Forja de Heróis</span></p>
+      <div class="section-tag">Games · Em desenvolvimento</div>
+      <h1 class="section-title">Forja de Heróis</h1>
+      <p class="case-lead">Estúdio de criação de cartas colecionáveis para um jogo de heróis que está sendo desenvolvido na Unity. Gera personagens completos em C#, com país e cidade de origem, poderes, ficha técnica e arte, e publica um catálogo versionado que o jogo lê.</p>
+      <div class="case-actions">
+        <span class="project-link is-private">🔒 Código privado · uso interno</span>
+      </div>
+      <dl class="case-meta">
+        <div><dt>Papel</dt><dd>Projeto pessoal</dd></div>
+        <div><dt>Stack</dt><dd>C#, .NET 10, Blazor Server, PostgreSQL</dd></div>
+        <div><dt>Qualidade</dt><dd>314 testes automatizados (xUnit)</dd></div>
+      </dl>
+
+      <p class="case-note">O Estúdio é uma ferramenta de uso interno e roda localmente, por isso não tem versão online. O jogo na Unity está em desenvolvimento.</p>
+      <section class="case-section">
+        <h2>O que é</h2>
+        <p>O Estúdio é a ferramenta onde as cartas do jogo nascem: gera lotes de personagens, permite revisar, editar e aprovar cada carta, e publica o catálogo final. O jogo, feito na Unity, só importa esse catálogo.</p>
+      </section>
+      <section class="case-section">
+        <h2>O que tem</h2>
+        <ul>
+          <li>Geração em lote de heróis e vilões, com país (193 da ONU e mais), cidade de origem, papel, poderes e equipamentos</li>
+          <li>Nomes heroicos sem repetição e frases de efeito ligadas ao papel, ao poder e à cidade</li>
+          <li>Cartas de personagem e de cenário, com custo, vida, ataque e defesa calculados por regra</li>
+          <li>Revisão e aprovação com número de colecionador impresso no card</li>
+          <li>Arte gerada por API de imagem, em qualidade alta só para as cartas aprovadas</li>
+          <li>Catálogo versionado (JSON + imagens) como único contrato entre o Estúdio e o jogo</li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>Como foi construído</h2>
+        <ul>
+          <li>Solução em camadas: Core (regras), Api (banco, geração, cards e catálogo), Web (telas em Blazor) e Tests</li>
+          <li>Cards montados em HTML e renderizados como imagem com Playwright</li>
+          <li>Chaves de API fora do código (user-secrets) e migrações automáticas do banco ao iniciar</li>
+        </ul>
+      </section>
+      <div class="case-actions">
+        <a href="../index.html#contato" class="btn-primary"><span>Quero um sistema assim</span></a>
+        <a href="../index.html#projetos" class="btn-secondary">Ver outros projetos</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="../assets/LOGOO.png" alt="GenesisTec">
+      <span>GENESISTEC</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Matheuscunha20" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/matheus-cunha-275492160" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../privacidade.html">Privacidade</a>
+    </div>
+    <p class="footer-copy">© <span id="year">2026</span> GenesisTec · Matheus Cunha</p>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
