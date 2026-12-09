@@ -41,4 +41,4 @@ meu-portfolio/
 ```
 
 ---
-Desenvolvido por [Matheus Cunha](https://www.linkedin.com/in/matheus-cunha-dev)
+Desenvolvido por [Matheus Cunha](https://www.linkedin.com/in/matheus-cunha-275492160)
